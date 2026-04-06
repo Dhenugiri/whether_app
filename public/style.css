@@ -1,0 +1,89 @@
+body{
+    margin:0;
+    font-family:Segoe UI;
+    background:#0f2027;
+    color:white;
+    text-align:center;
+    }
+    
+    .navbar{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 40px;
+    background:#16222a;
+    }
+    
+    .tabs button{
+    margin-left:10px;
+    padding:10px 16px;
+    border:none;
+    border-radius:6px;
+    background:#2c3e50;
+    color:white;
+    cursor:pointer;
+    }
+    
+    .search-bar{
+    margin-top:20px;
+    }
+    
+    .search-bar input{
+    padding:12px;
+    border:none;
+    border-radius:6px;
+    }
+    
+    .search-bar button{
+    padding:12px;
+    margin-left:6px;
+    border:none;
+    border-radius:6px;
+    background:black;
+    color:white;
+    cursor:pointer;
+    }
+    
+    .weather-card{
+    margin:30px auto;
+    width:320px;
+    background:rgba(255,255,255,0.08);
+    padding:30px;
+    border-radius:16px;
+    }
+    
+    .weather-card img{
+    width:80px;
+    }
+    
+    .details{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-top:20px;
+    }
+    
+    .tab{
+    display:none;
+    padding:30px;
+    }
+    
+    #forecast-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    }
+    
+    .forecast-card{
+    background:rgba(255,255,255,0.1);
+    padding:15px;
+    border-radius:10px;
+    width:110px;
+    }
+    
+    #map{
+    width:85%;
+    height:400px;
+    margin:30px auto;
+    border-radius:12px;
+    }

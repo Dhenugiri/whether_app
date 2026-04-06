@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WeatherSphere</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+<h2>WeatherSphere</h2>
+
+<div class="tabs">
+<button onclick="showTab('current')">Current</button>
+<button onclick="showTab('forecast')">Forecast</button>
+<button onclick="showTab('radar')">Radar</button>
+</div>
+
+</nav>
+
+
+<div class="search-bar">
+<input id="city" placeholder="Enter city">
+<button onclick="getWeather()">Search</button>
+<button onclick="getLocationWeather()">📍</button>
+</div>
+
+
+<!-- CURRENT WEATHER -->
+
+<section id="current" class="tab">
+
+<div class="weather-card">
+
+<h2 id="city-name"></h2>
+
+<img id="icon">
+
+<h1 id="temp"></h1>
+
+<p id="desc"></p>
+
+<div class="details">
+
+<div>Humidity <span id="humidity"></span></div>
+<div>Wind <span id="wind"></span></div>
+<div>Pressure <span id="pressure"></span></div>
+<div>Feels <span id="feels"></span></div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FORECAST -->
+
+<section id="forecast" class="tab">
+
+<h2>5 Day Forecast</h2>
+
+<div id="forecast-container"></div>
+
+</section>
+
+
+<!-- RADAR -->
+
+<section id="radar" class="tab">
+
+<h2>Weather Radar</h2>
+
+<div id="map"></div>
+
+</section>
+
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
